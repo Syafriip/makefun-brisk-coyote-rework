@@ -7,7 +7,15 @@ LINE = (
 )
 
 
+BUDGET = {"table": 20, "sandpaper_and_oil": 5}
+LIST_PRICE = 95
+FALLBACK_PRICE = 60
+
+
 def main() -> None:
+    spent = sum(BUDGET.values())
+    assert spent == 25, spent
+    assert FALLBACK_PRICE < LIST_PRICE
     print(LINE)
 
 
